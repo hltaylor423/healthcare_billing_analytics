@@ -1,0 +1,10 @@
+.vscode/
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.pdb
+*.app
+*.log
+.DS_Store
